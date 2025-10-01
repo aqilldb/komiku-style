@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PORTOFOLIO - Web Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Chewy&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hidden Audio Element -->
+    <audio id="background-music" loop>
+        <source src="https://files.catbox.moe/tey4dr.mp4" type="audio/mp4">
+        Your browser does not support the audio element.
+    </audio>
+
+    <!-- Music Player Screen -->
+    <div id="music-player">
+        <div class="music-container">
+            <h1 class="music-title">PORTO MUSIC</h1>
+            
+            <div class="album-art"></div>
+            
+            <div class="song-info">
+                <h2 class="song-title">Epic Adventure</h2>
+                <p class="song-artist">Reyn Sound Squad</p>
+            </div>
+            
+            <div class="progress-container" id="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            
+            <div class="time-display">
+                <span id="current-time">0:00</span>
+                <span id="total-time">0:00</span>
+            </div>
+            
+            <div class="controls">
+                <div class="control-btn" id="prev-btn">⏮</div>
+                <div class="control-btn play-btn" id="play-btn">▶</div>
+                <div class="control-btn" id="next-btn">⏭</div>
+            </div>
+            
+            <div class="volume-container">
+                <span>🔊</span>
+                <div class="volume-slider" id="volume-slider">
+                    <div class="volume-level" id="volume-level"></div>
+                </div>
+            </div>
+            
+            <button class="enter-btn" id="enter-btn">ENTER PORTFOLIO</button>
+            <div class="loading-text" id="loading-text">Loading music...</div>
+        </div>
+        
+        <button class="skip-animation" id="skip-btn">Skip Intro</button>
+    </div>
+
+    <!-- Main Website Content -->
+    <div id="main-content">
+        <!-- Header & Navigation -->
+        <header>
+            <div class="container">
+                <nav>
+                    <a href="#" class="logo">REYN<span>FOLIO</span></a>
+                    <ul class="nav-links">
+                        <li><a href="#home" class="nav-link active">HOME</a></li>
+                        <li><a href="#about" class="nav-link">TENTANG</a></li>
+                        <li><a href="#projects" class="nav-link">PROYEK</a></li>
+                        <li><a href="#contact" class="nav-link">KONTAK</a></li>
+                    </ul>
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>BOOM! SAYA <span>REYN X</span> WEB DEVELOPER</h1>
+                        <p>Saya membuat website yang menarik, fungsional, dan responsif dengan sentuhan kreatif seperti komik yang membuatnya menonjol!</p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn">LIHAT PROYEK</a>
+                            <a href="#contact" class="btn btn-secondary">HUBUNGI SAYA</a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://files.catbox.moe/ph86m5.jpg" alt="Profile Picture">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="section" id="about">
+            <div class="container">
+                <div class="section-title">
+                    <h2>TENTANG SAYA</h2>
+                    <p>Mari berkenalan lebih dekat dengan saya dan keahlian yang saya miliki</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>MENCIPTAKAN PENGALAMAN DIGITAL YANG MENARIK</h3>
+                        <p>Saya adalah seorang web developer dengan pengalaman lebih dari 1 tahun dalam mengembangkan website dan aplikasi web. Saya memiliki passion dalam menciptakan solusi digital yang tidak hanya fungsional tetapi juga memberikan pengalaman pengguna yang luar biasa.</p>
+                        <p>Saya mengkhususkan diri dalam pengembangan front-end dengan teknologi modern seperti React, Vue.js, dan teknologi web terbaru lainnya. Saya selalu berusaha untuk tetap update dengan tren dan teknologi terbaru dalam industri web development.</p>
+                        <div class="skills">
+                            <div class="skill">HTML/CSS</div>
+                            <div class="skill">JAVASCRIPT</div>
+                            <div class="skill">REACT</div>
+                            <div class="skill">VUE.JS</div>
+                            <div class="skill">UI/UX DESIGN</div>
+                            <div class="skill">RESPONSIVE DESIGN</div>
+                            <div class="skill">ANIMASI</div>
+                            <div class="skill">KOMIK STYLE</div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="https://files.catbox.moe/oo6ewu.jpg" alt="About Image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="section projects" id="projects">
+            <div class="container">
+                <div class="section-title">
+                    <h2>PROYEK TERBARU</h2>
+                    <p>Beberapa karya terbaik yang telah saya selesaikan untuk klien dari berbagai industri</p>
+                </div>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://files.catbox.moe/ea3cj2.jpg" alt="Project 1">
+                        </div>
+                        <div class="project-content">
+                            <h3>E-COMMERCE PLATFORM</h3>
+                            <p>Platform e-commerce modern dengan fitur pembayaran terintegrasi dan manajemen inventaris yang canggih.</p>
+                            <div class="project-tags">
+                                <div class="project-tag">REACT</div>
+                                <div class="project-tag">NODE.JS</div>
+                                <div class="project-tag">MONGODB</div>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">LIHAT DEMO</a>
+                                <a href="#" class="project-link">KODE SUMBER</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://files.catbox.moe/72w1z3.jpg" alt="Project 2">
+                        </div>
+                        <div class="project-content">
+                            <h3>PANEL ANALYTICS</h3>
+                            <p>Dashboard analitik dengan visualisasi data interaktif untuk membantu menjalankan sebuah script .</p>
+                            <div class="project-tags">
+                                <div class="project-tag">VUE.JS</div>
+                                <div class="project-tag">D3.JS</div>
+                                <div class="project-tag">FIREBASE</div>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">LIHAT DEMO</a>
+                                <a href="#" class="project-link">KODE SUMBER</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="https://files.catbox.moe/u1xhdh.jpg" alt="Project 3">
+                        </div>
+                        <div class="project-content">
+                            <h3>WHATSAPP IMMUNE APP</h3>
+                            <p>Aplikasi whatsapp premium yang dibuat oleh saya sendiri dan berfungsi untuk mencegah seseorang yang ingin mengirim virus kepada anda agar kita aman.</p>
+                            <div class="project-tags">
+                                <div class="project-tag">REACT NATIVE</div>
+                                <div class="project-tag">GRAPHQL</div>
+                                <div class="project-tag">STRIPE</div>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">LIHAT DEMO</a>
+                                <a href="#" class="project-link">KODE SUMBER</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact" id="contact">
+            <div class="container">
+                <div class="section-title">
+                    <h2>HUBUNGI SAYA</h2>
+                    <p>Mari berkolaborasi untuk mewujudkan ide digital Anda menjadi kenyataan</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>MARI BEKERJA SAMA</h3>
+                        <p>Saya selalu terbuka untuk mendiskusikan proyek baru, ide kreatif, atau peluang untuk menjadi bagian dari visi Anda.</p>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                        <polyline points="22,6 12,13 2,6"></polyline>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>EMAIL</h4>
+                                    <p>rennatech@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>TELEPON</h4>
+                                    <p>+62 8810 3603 2734</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                        <circle cx="12" cy="10" r="3"></circle>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h4>LOKASI</h4>
+                                    <p>Surabaya, Indonesia</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="name">NAMA LENGKAP</label>
+                                <input type="text" id="name" class="form-control" placeholder="Masukkan nama lengkap" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">EMAIL</label>
+                                <input type="email" id="email" class="form-control" placeholder="Masukkan alamat email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">SUBJEK</label>
+                                <input type="text" id="subject" class="form-control" placeholder="Masukkan subjek pesan" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">PESAN</label>
+                                <textarea id="message" class="form-control" placeholder="Tulis pesan Anda di sini" required></textarea>
+                            </div>
+                            <button type="submit" class="btn">KIRIM PESAN</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-about">
+                        <div class="footer-logo">KOMIK<span>FOLIO</span></div>
+                        <p>Web developer dengan passion menciptakan pengalaman digital yang menarik dan fungsional seperti komik.</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path>
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-links">
+                        <div class="footer-column">
+                            <h4>TAUTAN CEPAT</h4>
+                            <ul>
+                                <li><a href="#home">Home</a></li>
+                                <li><a href="#about">Tentang</a></li>
+                                <li><a href="#projects">Proyek</a></li>
+                                <li><a href="#contact">Kontak</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-column">
+                            <h4>LAYANAN</h4>
+                            <ul>
+                                <li><a href="#">Web Development</a></li>
+                                <li><a href="#">UI/UX Design</a></li>
+                                <li><a href="#">Mobile Apps</a></li>
+                                <li><a href="#">Consulting</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2025 RENNXFOLIO. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
